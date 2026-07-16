@@ -440,7 +440,7 @@ function Header({ activeDex, setActiveDex, search, setSearch, menuOpen, setMenuO
   const tabs = ['All', ...DEXES]
 
   return (
-    <header className="sticky top-0 z-40 bg-black/95 backdrop-blur-sm border-b border-white/10">
+    <header className="sticky top-0 z-40 bg-black border-b border-white/10">
       <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 py-4 flex items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           <span className="font-podium text-white font-bold uppercase text-2xl sm:text-3xl tracking-wider">
