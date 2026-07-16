@@ -493,7 +493,7 @@ function Header({ activeDex, setActiveDex, search, setSearch, menuOpen, setMenuO
 
       {/* Mobile overlay */}
       {menuOpen && (
-        <div className="fixed inset-0 z-50 bg-black/95 backdrop-blur-sm flex flex-col">
+        <div className="fixed inset-0 z-50 bg-black flex flex-col">
           <div className="flex items-center justify-between px-4 py-4 border-b border-white/10">
             <span className="font-podium text-white font-bold uppercase text-2xl tracking-wider">
               RWA/PERPS
@@ -503,7 +503,7 @@ function Header({ activeDex, setActiveDex, search, setSearch, menuOpen, setMenuO
             </button>
           </div>
 
-          <div className="px-4 py-4">
+          <div className="px-4 pt-6 pb-2">
             <div className="flex items-center border border-white/30 focus-within:border-white/60 px-5 py-3 gap-3">
               <Search size={14} className="text-white/50" />
               <input
@@ -515,7 +515,7 @@ function Header({ activeDex, setActiveDex, search, setSearch, menuOpen, setMenuO
             </div>
           </div>
 
-          <div className="flex flex-col px-4 gap-1 overflow-y-auto">
+          <div className="flex flex-col px-4 pt-4 gap-1 overflow-y-auto">
             {tabs.map((tab, i) => {
               const id = tab === 'All' ? 'All' : tab
               const active = activeDex === id
